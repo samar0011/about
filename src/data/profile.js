@@ -6,7 +6,7 @@ export const profile = {
   location: 'Bengaluru, India',
   email: 'samarjeet.kumar2210@gmail.com',
   phone: '+91-8955445695',
-  resume: '/Samarjeet_Kumar_Resume.pdf',
+  resume: `${import.meta.env.BASE_URL}Samarjeet_Kumar_FullStack_Resume.pdf`,
   links: {
     linkedin: 'https://www.linkedin.com/in/samarjeet-kumar-8236a0196',
     github: 'https://github.com/samar0011',
