@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta
+      name="description"
+      content="Samarjeet Kumar — Full Stack Software Engineer. React, FastAPI, PostgreSQL, Redis."
+    />
+    <title>Samarjeet Kumar — Engineer Lab</title>
+    <script>
+      if ('scrollRestoration' in history) history.scrollRestoration = 'manual'
+      function startAtTop() {
+        if (location.hash) history.replaceState(null, '', location.pathname + location.search)
+        window.scrollTo(0, 0)
+      }
+      startAtTop()
+      window.addEventListener('DOMContentLoaded', startAtTop)
+      window.addEventListener('load', startAtTop)
+      window.addEventListener('pageshow', startAtTop)
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Outfit:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script
+      type="text/javascript"
+      src="https://cdn.jsdelivr.net/npm/@emailjs/browser@5/dist/email.min.js"
+    ></script>
+    <script type="text/javascript">
+      window.EMAILJS = {
+        publicKey: 'hbaMTfZqlyTuCCv-7',
+        serviceId: 'service_am272rk',
+        templateId: 'template_gsu9m1p',
+      }
+      emailjs.init({ publicKey: window.EMAILJS.publicKey })
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
